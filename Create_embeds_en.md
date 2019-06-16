@@ -1,5 +1,5 @@
 # Creating embeds
-To create an embed just send a new message in a channel where you have the permission to edit messages.  
+To create an embed just send a new message in a channel where you have the permission to manage messages.  
 
 You tell the bot that your message contains instructions for an embed by starting the first line with `$embed:`.  
 In the following lines you may now define the instruction/content of that embed.
@@ -27,7 +27,7 @@ _(will be ignored if no author no title is specified)_
 
 * `$timestamp:`/`$t:` - The time that should be displayed in the footer of the embed in the [ISO_8601](https://wikipedia.org/wiki/ISO_8601) format (_example: `2019-06-15T12:26:01+02:00`_. `now` will display the time when the embed was created
 
-* `$footer:`/`$f:` - The text displaed in the footer of the embed
+* `$footer:`/`$f:` - The text displayed in the footer of the embed
 
 * `$footerImage:`/`$footer-image:`/`$fi:` - The small icon displayed near the footer text  
 _(will be ignored if no footer text is specified)_
@@ -46,3 +46,7 @@ If you want you can have either up to 3 paragraphs [near each other](images/embe
 Structuring your text in paragraphs is pretty simple, just start a line with a title with a `#` followed by the title.  
 For in line paragraphs just use two (`##`).  
 Look at the example for a detailed look.
+
+In your text you may use disords [formatting](https://support.discordapp.com/hc/en-us/articles/210298617-Markdown-Text-101-Chat-Formatting-Bold-Italic-Underline-) as usual including mentions and the default emoticons (sadly custom ones are not supported 😕).  
+In addition you can use named links, for example `[click me](http://whatthefuckshouldimakefordinner.com)` will result in [click me](http://whatthefuckshouldimakefordinner.com).  
+
