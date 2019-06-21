@@ -1,5 +1,5 @@
-# Creating embeds
-To create an embed just send a new message in a channel where you have the permission to manage messages.  
+# Writing embeds
+To write a custom embed just send a new message in a channel where you have the permission to manage messages.  
 
 You tell the bot that your message contains instructions for an embed by starting the first line with `$embed:`.  
 In the following lines you may now define the instruction/content of that embed.
