@@ -1,4 +1,5 @@
 <img align="right" src="https://raw.githubusercontent.com/joblo2213/Minzomat/master/images/minzomat.png" height="128" width="128">  
+
 # Erstellen von Embeds 
 Um sogenannte Embeds zu erstellen must du nur eine Nachricht in einen Textkanal schicken, in dem du die nötige Berechtigung zum Verwalten von Nachrichten hast.
 

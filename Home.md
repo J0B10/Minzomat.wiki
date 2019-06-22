@@ -1,4 +1,5 @@
 <img align="right" src="https://raw.githubusercontent.com/joblo2213/Minzomat/master/images/minzomat.png" height="128" width="128">  
+
 # Content  
 _Available translations:_ [🇩🇪](Home_de)
 

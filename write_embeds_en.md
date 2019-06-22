@@ -1,5 +1,6 @@
 <img align="right" src="https://raw.githubusercontent.com/joblo2213/Minzomat/master/images/minzomat.png" height="128" width="128">  
-# Writing embeds
+
+# Writing embeds  
 To write a custom embed just send a new message in a channel where you have the permission to manage messages.  
 
 You tell the bot that your message contains instructions for an embed by starting the first line with `$embed:`.  
