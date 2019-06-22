@@ -10,16 +10,16 @@ In the following lines you may now define the instruction/content of that embed.
 
  For changing settings like the embed author, the color and similar you assign values to the following keywords:
 
-* `$autor:`/`$a:` - the name of the author that should be displayed in the embed
+* `$author:`/`$a:` - the name of the author that should be displayed in the embed
 
 * `$authorUrl:`/`$author-url:`/`$au:` - The url you are forwarded to when clicking on the author  
-_(will be ignored if no author no author name is specified)_
+_(will be ignored if no author name is specified)_
 
 * `$authorIcon:`/ `$author-icon:`/`$ai:` - The avatar of the author  
-_(will be ignored if no author no author name is specified)_
+_(will be ignored if no author name is specified)_
 
 * `$titleURL:`/`$title-url:`/`$url` - The hyperlink you are forwarded to when clicking on the title  
-_(will be ignored if no author no title is specified)_
+_(will be ignored if no title is specified)_
 
 * `$thumbnail:`/`$thumbnailImage:`/`$thumbnail-image:`/`$ti:` - The thumbnail image that is displayed in the upper right corner of the embed.
 

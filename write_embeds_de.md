@@ -3,14 +3,14 @@
 # Erstellen von Embeds 
 Um sogenannte Embeds zu erstellen must du nur eine Nachricht in einen Textkanal schicken, in dem du die nötige Berechtigung zum Verwalten von Nachrichten hast.
 
-Um dem Bot deutlich zu machen, dass deine Nachricht als embed dargestellt werden soll beginne die erste Zeile deiner Nachricht mit `$embed:`.  
+Um dem Bot deutlich zu machen, dass deine Nachricht als Embed dargestellt werden soll, beginne die erste Zeile deiner Nachricht mit `$embed:`.  
 In den folgenden Zeilen gibst du die Instruktionen / den Inhalt für das Embed an.
 
 ### Schlüsselwörter
 
 Um Einstellungen wie den embed Autor oder die Farbe zu ändern musst du den folgenden Schlüsselwörtern Werte zuweißen:
 
-* `$autor:`/`$a:` - der Name des Autors der im Embed angezeigt werden soll
+* `$author:`/`$a:` - der Name des Autors der im Embed angezeigt werden soll
 
 * `$authorUrl:`/`$author-url:`/`$au:` - der Link der aufgerufen werden soll wenn man auf den Namen klickt   
 _(wird ignoriert wenn du keinen Autor-Namen angibst)_
