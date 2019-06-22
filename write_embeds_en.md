@@ -1,4 +1,4 @@
-<img align="right" src="https://raw.githubusercontent.com/joblo2213/Minzomat/master/images/minzomat.png" height="128" width="128">  
+<img align="right" src="https://raw.githubusercontent.com/joblo2213/Minzomat/master/images/minzomat.png" height="96" width="96">  
 
 # Writing embeds  
 To write a custom embed just send a new message in a channel where you have the permission to manage messages.  

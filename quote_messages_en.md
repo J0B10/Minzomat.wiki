@@ -1,4 +1,4 @@
-<img align="right" src="https://raw.githubusercontent.com/joblo2213/Minzomat/master/images/minzomat.png" height="128" width="128">  
+<img align="right" src="https://raw.githubusercontent.com/joblo2213/Minzomat/master/images/minzomat.png" height="96" width="96">  
 
 # Quoting messages 
 Quoting recent messages form other users is pretty easy:  
